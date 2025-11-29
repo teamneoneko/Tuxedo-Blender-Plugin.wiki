@@ -464,5 +464,5 @@ If you don't have the required visemes, you need to create them first.
 - [Baking Overview](Baking) - Complete baking workflow
 
 **External Resources:**
-- [VRChat Face Tracking Documentation](https://docs.vrchat.com/docs/face-tracking)
-- [SRanipal SDK](https://developer.vive.com/resources/vive-sense/sdk/vive-facial-tracking-sdk/)
+- [VRChat Face Tracking Documentation](https://docs.vrcft.io/docs/intro/getting-started)
+- [Vive SDK](https://developer.vive.com/eu/support/sdk/category_howto/where-to-download-eye-tracking-runtime-and-sdk.html)
