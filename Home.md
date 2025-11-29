@@ -119,4 +119,4 @@ If you're using an older version of Blender, please upgrade to Blender 5.0 to us
 
 ---
 
-**Last Updated:** November 29, 2025 | **Plugin Version:** 1.1.0 | **Blender Version:** 5.0.0+
+**Last Updated:** November 29, 2025 | **Plugin Version:** 1.2.0 | **Blender Version:** 5.0.0+
